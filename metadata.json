@@ -1,0 +1,5 @@
+{
+  "name": "MonoBanker AI",
+  "description": "A modern, automated banking system for Monopoly gameplay with an integrated AI Banker for rule clarifications and game commentary.",
+  "requestFramePermissions": []
+}
